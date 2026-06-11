@@ -8,6 +8,6 @@ A minimal Python greeting script.
 python greet.py --name Alice
 ```
 
-## Requirments
+## Requirements
 
 - Python 3.8+
